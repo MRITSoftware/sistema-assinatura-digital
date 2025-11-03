@@ -1,0 +1,49 @@
+{
+  "name": "sistema-assinatura-digital-pdf",
+  "version": "1.0.0",
+  "description": "Sistema web para assinatura digital de PDF",
+  "scripts": {
+    "dev": "next dev -p 3002",
+    "build": "next build",
+    "start": "next start -p 3002",
+    "lint": "next lint",
+    "production": "NODE_ENV=production next start -p 3002"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "bcryptjs": "^3.0.2",
+    "better-sqlite3": "^12.4.1",
+    "crypto-js": "^4.1.1",
+    "file-saver": "^2.0.5",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.552.0",
+    "mercadopago": "^2.9.0",
+    "mysql2": "^3.15.3",
+    "next": "^14.0.0",
+    "next-auth": "^4.24.13",
+    "nodemailer": "^7.0.10",
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-signature-canvas": "^1.0.6"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^3.0.0",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/crypto-js": "^4.1.1",
+    "@types/file-saver": "^2.0.5",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^20.0.0",
+    "@types/nodemailer": "^7.0.3",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.3.0",
+    "typescript": "^5.0.0"
+  }
+}

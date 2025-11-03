@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 30, 41, 59;
+  --background-rgb: 240, 247, 255;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background-color: rgb(var(--background-rgb));
+}
+
+/* Estilo para notificações personalizadas */
+@layer components {
+  .notification {
+    @apply rounded-xl border-2 shadow-sm p-4 flex items-start gap-3;
+  }
+  
+  .notification-success {
+    @apply notification bg-green-50 border-green-200 text-green-800;
+  }
+  
+  .notification-error {
+    @apply notification bg-red-50 border-red-200 text-red-800;
+  }
+  
+  .notification-warning {
+    @apply notification bg-yellow-50 border-yellow-200 text-yellow-800;
+  }
+  
+  .notification-info {
+    @apply notification bg-blue-50 border-blue-200 text-blue-800;
+  }
+}

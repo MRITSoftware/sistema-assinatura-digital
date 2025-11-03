@@ -1,0 +1,42 @@
+===========================================
+ARQUIVOS PARA ENVIAR VIA FTP/SSH À HOSTINGER
+===========================================
+
+PASTAS PARA ENVIAR:
+-------------------
+.next/              ← Build do Next.js (OBRIGATÓRIO)
+app/                 ← Páginas e rotas do Next.js
+components/          ← Componentes React
+lib/                 ← Bibliotecas e utilitários
+utils/               ← Utilitários
+types/               ← Declarações de tipos TypeScript (se existir)
+
+ARQUIVOS PARA ENVIAR:
+--------------------
+package.json         ← Dependências do projeto
+package-lock.json    ← Versões exatas das dependências
+next.config.js      ← Configuração do Next.js
+tsconfig.json        ← Configuração TypeScript
+tailwind.config.js   ← Configuração Tailwind CSS
+postcss.config.js    ← Configuração PostCSS
+middleware.ts        ← Middleware do Next.js
+next-env.d.ts        ← Tipos do Next.js (gerado automaticamente)
+
+ARQUIVOS NÃO ENVIAR:
+--------------------
+❌ node_modules/     (instale no servidor com: npm install --production)
+❌ .env ou .env.local (crie no servidor baseado em .env.example)
+❌ database.sqlite    (será criado automaticamente no servidor)
+❌ .git/              (se existir)
+❌ .next/cache/       (pode ser recriado)
+❌ Arquivos de desenvolvimento
+
+NOTA IMPORTANTE:
+----------------
+No servidor da Hostinger, você precisará:
+1. Criar o arquivo .env com as variáveis de ambiente
+2. Executar: npm install --production
+3. Não é necessário executar npm run build novamente (já está feito!)
+
+===========================================
+

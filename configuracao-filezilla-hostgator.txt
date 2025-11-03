@@ -1,0 +1,44 @@
+CONFIGURAÇÃO FILEZILLA - HOSTGATOR
+====================================
+
+CREDENCIAIS PARA TESTAR:
+------------------------
+Host: br838.hostgator.com.br
+OU: ftp.br838.hostgator.com.br
+OU: ftp.esign.mrit.com.br
+
+Usuário: math4513
+Senha: ONN7RW9MA6FU
+
+PORTA:
+------
+22 (SFTP) - RECOMENDADO
+OU
+21 (FTP) - Se SFTP não funcionar
+
+PROTOCOLO:
+----------
+SFTP (Secure FTP) - RECOMENDADO
+OU
+FTP - Se SFTP não funcionar
+
+CAMINHO REMOTO:
+---------------
+public_html/esign
+OU
+domains/esign.mrit.com.br/public_html/esign
+
+TESTE SEQUENCIAL:
+-----------------
+1. Tente SFTP na porta 22 primeiro
+2. Se não funcionar, tente FTP na porta 21
+3. Se ainda não funcionar, busque credenciais FTP no cPanel
+
+OBTER CREDENCIAIS FTP NO cPANEL:
+---------------------------------
+1. Acesse: https://br838.hostgator.com.br:2083/
+2. Login: math4513 / ONN7RW9MA6FU
+3. Procure: "FTP Accounts" ou "Contas FTP"
+4. Ou: "SSH Access" ou "Acesso SSH"
+5. Anote host, usuário, senha e porta FTP
+

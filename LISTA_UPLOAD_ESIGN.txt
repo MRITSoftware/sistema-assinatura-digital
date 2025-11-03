@@ -1,0 +1,96 @@
+===============================================
+LISTA DE ARQUIVOS PARA UPLOAD NO SERVIDOR
+===============================================
+Pasta destino: public_html/esign
+===============================================
+
+PASTAS PARA ENVIAR (arraste inteiras):
+=========================================
+
+✅ .next/              ← Build do Next.js (CRÍTICO!)
+✅ app/                ← Páginas e rotas
+✅ components/         ← Componentes React
+✅ lib/                ← Bibliotecas e utilitários
+✅ utils/              ← Utilitários
+✅ types/              ← Declarações TypeScript
+
+===============================================
+
+ARQUIVOS PARA ENVIAR:
+=========================================
+
+✅ package.json
+✅ package-lock.json
+✅ next.config.js
+✅ tsconfig.json
+✅ tailwind.config.js
+✅ postcss.config.js
+✅ middleware.ts
+✅ next-env.d.ts
+
+===============================================
+
+❌ NÃO ENVIAR:
+=========================================
+
+❌ node_modules/        (instale no servidor)
+❌ database.sqlite       (será criado automaticamente)
+❌ .env ou .env.local    (crie no servidor)
+❌ .git/                 (se existir)
+❌ Arquivos .bat, .sh   (scripts de desenvolvimento)
+❌ README.md e outros .md (documentação)
+
+===============================================
+
+ORDEM RECOMENDADA DE UPLOAD:
+=========================================
+
+1. Primeiro envie as PASTAS maiores:
+   - .next/ (pode ser grande, pode demorar)
+   - app/
+   - components/
+
+2. Depois as pastas menores:
+   - lib/
+   - utils/
+   - types/
+
+3. Por último, os ARQUIVOS:
+   - package.json
+   - package-lock.json
+   - next.config.js
+   - tsconfig.json
+   - tailwind.config.js
+   - postcss.config.js
+   - middleware.ts
+   - next-env.d.ts
+
+===============================================
+
+VERIFICAÇÃO APÓS UPLOAD:
+=========================================
+
+Na pasta esign/ do servidor, você deve ter:
+
+📁 Pastas (6):
+   - .next/
+   - app/
+   - components/
+   - lib/
+   - utils/
+   - types/
+
+📄 Arquivos (8):
+   - package.json
+   - package-lock.json
+   - next.config.js
+   - tsconfig.json
+   - tailwind.config.js
+   - postcss.config.js
+   - middleware.ts
+   - next-env.d.ts
+
+TOTAL: 6 pastas + 8 arquivos = 14 itens
+
+===============================================
+
